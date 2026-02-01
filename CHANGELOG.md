@@ -1,9 +1,11 @@
 # Changelog
 
-## [2.1.1] - 2026-02-01
+## [2.2.0] - 2026-02-01
 ### Added
 - **Font Variation Weight Support**: Added `withFontVariationWeight(double weight)` method to `TextStyle` extension for precise font weight control using variable fonts.
 - **Enhanced Font Weight Extensions**: All font weight getters (w100-w900, thin-mostThick) now automatically include `fontVariations` parameter for better variable font support.
+- **Padding Extension Enhancement**: Added directional padding methods (`paddingLeft`, `paddingTop`, `paddingRight`, `paddingBottom`) for more granular widget padding control.
+- **EdgeInsets Extension**: Introduced `EdgeInsetsX` extension with comprehensive insets methods including `insetsAll`, `insetsLTRB`, `insetsOnly`, `insetsSymmetric`, `insetsHorizontal`, `insetsVertical`, `insetsLeft`, `insetsTop`, `insetsRight`, and `insetsBottom` for advanced padding composition and manipulation.
 
 ## [2.1.0] - 2026-01-16
 ### Changed
